@@ -66,7 +66,7 @@ jobs:
 
       - uses: oven-sh/setup-bun@v2
         with:
-          bun-version: "1.4"
+          bun-version: "1.5"
 
       - run: bun install --frozen-lockfile
 
@@ -93,7 +93,7 @@ jobs:
       # which is how the first release run reached `bunx: command not found`.
       - uses: oven-sh/setup-bun@v2
         with:
-          bun-version: "1.4"
+          bun-version: "1.5"
 
       # Deployed from the repository root, not apps/web: the Vercel project's
       # Root Directory setting selects apps/web out of the uploaded tree, and
